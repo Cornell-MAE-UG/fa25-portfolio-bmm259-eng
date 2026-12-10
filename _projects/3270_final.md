@@ -47,7 +47,7 @@ The FEM displacements are 11% higher than the hand calculated displacements, whi
 
 **2. Describe material used and its relevant mechanical properties.**
 
-We used Aluminum 7075-T6, a high-strength, heat-treated aluminum alloy with Zinc as the main strengthening agent. The modulus of elasticity (Young’s Modulus) is $10.5 \cdot 10^6$ psi. The yield stress is 71.8 ksi. The fracture toughness ($K_{IC}$) is 24.3 $ksi\sqrt{in}$. The fatigue strength at $10^5$ cycles is 33.3 ksi. The density is 0.101 $lb/in^3$, and the cost per pound is $2.72/lb.
+We used Aluminum 7075-T6, a high-strength, heat-treated aluminum alloy with Zinc as the main strengthening agent. The modulus of elasticity (Young’s Modulus) is $$10.5 \cdot 10^6$$ psi. The yield stress is 71.8 ksi. The fracture toughness ($$K_{IC}$$) is 24.3 $$ksi\sqrt{in}$$. The fatigue strength at $$10^5$$ cycles is 33.3 ksi. The density is 0.101 $$lb/in^3$$, and the cost per pound is $2.72/lb.
 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
 
